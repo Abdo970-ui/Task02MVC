@@ -1,0 +1,38 @@
+﻿@model Course
+
+
+<div class="container">
+
+    <h3> Enroll Course: @Model.Title</h3>
+
+
+
+
+    <form action="Enroll" method="post">
+
+
+        <input type="hidden" value="@Model.Id" name="crsId" />  
+
+        <div class="mb-3">
+            <label for="Name" class="form-label">Name </label>
+            <input type="text" name="name" class="form-control" id="Name">
+         
+        </div>
+
+        <div class="mb-3">
+            <label for="Email" class="form-label">Email </label>
+            <input type="email" name="email" class="form-control" id="Email">
+         
+        </div>
+
+        <div class="mb-3">
+            <label for="Birthday" class="form-label">Birthday </label>
+            <input type="date" name="birthday" class="form-control" id="Birthday">
+         
+        </div>
+
+       
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+
+</div>
